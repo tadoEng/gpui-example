@@ -1,0 +1,11 @@
+[package]
+name = "gpui-example"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gpui = { package = "gpui-unofficial", version = "=1.28.1" }
+gpui_platform = { package = "gpui-platform-gpui-unofficial", version = "=1.28.1" }
+
+[profile.dev.package."*"]
+opt-level = 2
